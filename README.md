@@ -23,11 +23,13 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 ## Scripts
 
 ```bash
-yarn lint
-yarn lint:format
-yarn lint:full
+yarn typecheck   # TypeScript 7 alone
+yarn lint        # oxlint, with type checks
+yarn lint:full   # oxlint, oxfmt, knip, jscpd and scripts/check-source.ts
 yarn format
 ```
+
+The lint rules and why: `memory/adr/0001-lint-rules-against-shortcuts.md`. Reviewing a pull request: `CONTRIBUTING.md`.
 
 This template uses `oxlint` for linting and type-check diagnostics, and `oxfmt` for formatting.
 
