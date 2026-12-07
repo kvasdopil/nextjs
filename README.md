@@ -25,7 +25,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 ```bash
 yarn typecheck   # TypeScript 7 alone
 yarn lint        # oxlint, with type checks
-yarn lint:full   # oxlint, oxfmt, knip, jscpd and scripts/check-source.ts
+yarn lint:full   # oxlint, oxfmt, knip, jscpd, scripts/check-source.ts and the ADR index
 yarn format
 ```
 

@@ -1,13 +1,13 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
-  "entry": ["src/app/**/*.{ts,tsx}", "src/lib/utils.ts", "scripts/*.ts"],
-  "ignore": [
-    "next-env.d.ts",
-    "next.config.ts",
-    "postcss.config.mjs",
-    "jscpd.config.json",
-    "tailwind.config.*"
+  "entry": [
+    "src/app/**/*.{ts,tsx}",
+    "src/lib/utils.ts",
+    "scripts/*.ts"
   ],
-  "project": ["src/**/*.{ts,tsx}", "scripts/**/*.ts"],
-  "ignoreDependencies": ["tailwindcss"]
+  "project": [
+    "src/**/*.{ts,tsx,css}",
+    "scripts/**/*.ts"
+  ],
+  "ignoreExportsUsedInFile": true
 }

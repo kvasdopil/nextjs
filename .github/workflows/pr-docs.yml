@@ -1,0 +1,26 @@
+# Every pull request keeps the memory bank up to date: the code's changes in memory/, a decision in an ADR
+# (scripts/lib/pr-docs.ts, ADR 0003). Reads the description too, so editing it runs the check again.
+name: PR docs
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  memory-bank:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Memory bank and ADRs keep up with the code
+        run: node scripts/check-pr-docs.ts
+        env:
+          BASE_REF: origin/${{ github.base_ref }}
+          PR_BODY: ${{ github.event.pull_request.body }}
