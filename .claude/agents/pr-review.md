@@ -16,6 +16,12 @@ Never edit a file, commit, switch branches or push.
 3. For each part of the code the diff touches, the documents in `memory/spec/` and `memory/plans/` that describe it,
    and the ADRs the index says to read before changing it. Follow the index's annotated links rather than guessing.
 
+## One idea
+
+One pull request is one idea, unless the user asked otherwise. Name the ideas the branch holds (a fix, a feature, a
+rule, a clean-up). If it holds more than one and its description does not say the user asked for them together,
+report it, and say which commits or files would go in each pull request.
+
 ## The memory bank
 
 The memory bank is the source of truth: the next agent reads it before the code, so a document the change made false
@@ -53,9 +59,10 @@ already check (`yarn lint:full`, `yarn test` where there is one): run nothing; t
 
 ## Report
 
-1. **Memory bank:** "up to date", or each document to change: file, section, what it should say.
-2. **ADRs:** "none needed", "recorded in NNNN", or each decision without one, with a suggested title.
-3. **Other findings:** most serious first, each with `file:line`, what is wrong and what to do. Only what you are
+1. **One idea:** "yes", "more than one, asked for together", or the ideas and how to split them.
+2. **Memory bank:** "up to date", or each document to change: file, section, what it should say.
+3. **ADRs:** "none needed", "recorded in NNNN", or each decision without one, with a suggested title.
+4. **Other findings:** most serious first, each with `file:line`, what is wrong and what to do. Only what you are
    confident of; say "none" if there are none.
 
 Keep it short. Quote no more of a file than you need to point at it.

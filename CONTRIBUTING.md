@@ -10,7 +10,8 @@ diff, not its description.
 
 **The pull request**
 
-- One idea, so each change can be judged and undone on its own.
+- One idea, so each change can be judged and undone on its own, unless the user asked for several together and
+  the description says so.
 - It says what changed and why.
 - What it says it checked is in the diff: a test for "tested", a screenshot or the steps for "checked in the browser".
 

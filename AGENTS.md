@@ -1,6 +1,6 @@
 Read README and /docs before starting on a new task.
 
-Never commit anything to git unless explicitly asked by user. When asked, work on a branch and open a pull request; before opening one, and before pushing more commits to an open one, run the `pr-review` subagent (`.claude/agents/pr-review.md`) on the branch and fix or answer what it reports: it checks that `memory/` still says what the code does and that every decision has an ADR, then the "Reviewing a pull request" checklist in CONTRIBUTING.md ([ADR 0003](memory/adr/0003-a-review-subagent-checks-the-memory-bank.md)).
+Never commit anything to git unless explicitly asked by user. When asked, work on a branch and open a pull request. One pull request is one idea, unless the user asks otherwise: a new idea starts its own branch from `main`, and a pull request asked for with several says so in its description; before opening one, and before pushing more commits to an open one, run the `pr-review` subagent (`.claude/agents/pr-review.md`) on the branch and fix or answer what it reports: it checks that `memory/` still says what the code does and that every decision has an ADR, then the "Reviewing a pull request" checklist in CONTRIBUTING.md ([ADR 0003](memory/adr/0003-a-review-subagent-checks-the-memory-bank.md)).
 Do not launch dev server yourself, ask user to do that instead
 
 ## Verification
