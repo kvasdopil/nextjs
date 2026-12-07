@@ -1,11 +1,11 @@
 Read README and /docs before starting on a new task.
 
-Never commit anything to git unless explicitly asked by user. When asked, work on a branch and open a pull request; before opening one, go through "Reviewing a pull request" in CONTRIBUTING.md as its reviewer will, and fill in the template's "Memory bank" part: the "PR docs" check fails a PR that changes code without `memory/`, or decides something without an ADR, unless its description says why ([ADR 0003](memory/adr/0003-pull-requests-keep-the-memory-bank-up-to-date.md)).
+Never commit anything to git unless explicitly asked by user. When asked, work on a branch and open a pull request; before opening one, and before pushing more commits to an open one, run the `pr-review` subagent (`.claude/agents/pr-review.md`) on the branch and fix or answer what it reports: it checks that `memory/` still says what the code does and that every decision has an ADR, then the "Reviewing a pull request" checklist in CONTRIBUTING.md ([ADR 0003](memory/adr/0003-a-review-subagent-checks-the-memory-bank.md)).
 Do not launch dev server yourself, ask user to do that instead
 
 ## Verification
 
-Run `yarn lint:full` to check the project (oxlint with type checks, oxfmt, knip, jscpd, `scripts/check-source.ts`, and the ADR index with `scripts/check-pr-docs.ts`).
+Run `yarn lint:full` to check the project (oxlint with type checks, oxfmt, knip, jscpd, and `scripts/check-source.ts`).
 Run `yarn typecheck` for TypeScript alone, and `yarn build` to build the site.
 Run `yarn format` after you're done with the code.
 

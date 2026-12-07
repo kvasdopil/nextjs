@@ -36,8 +36,7 @@ diff, not its description.
 **Decisions and docs**
 
 - A change that goes against an ADR comes with a new ADR that says so; one that makes a new decision, with its own.
-  The "PR docs" check asks for both when the code, a config or the package list changes; it can't see a decision made
-  in code alone (a new module boundary, a new table, a new way data flows), and neither whether the right document
-  changed: that is the reviewer's. A `Memory: none` or `ADR: none` line has a reason you agree with.
+  The `pr-review` subagent (`.claude/agents/pr-review.md`) asks the same before a pull request goes up; its report is
+  advice, so these are still the reviewer's to check.
 - The spec in `memory/spec/` says what the code now does; `AGENTS.md` changes when an agent working here needs to
   know.

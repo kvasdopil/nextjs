@@ -17,8 +17,7 @@
     "lint:knip": "knip",
     "lint:jscpd": "jscpd --config jscpd.config.json",
     "lint:source": "node scripts/check-source.ts",
-    "lint:docs": "node scripts/check-pr-docs.ts",
-    "lint:full": "yarn lint && yarn lint:format && yarn lint:knip && yarn lint:jscpd && yarn lint:source && yarn lint:docs",
+    "lint:full": "yarn lint && yarn lint:format && yarn lint:knip && yarn lint:jscpd && yarn lint:source",
     "format": "oxfmt . --write"
   },
   "dependencies": {
