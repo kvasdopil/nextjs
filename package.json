@@ -2,35 +2,42 @@
   "name": "nextjs-sample",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
+  "packageManager": "yarn@1.22.22",
+  "engines": {
+    "node": ">=22.18"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "oxlint .",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint . --report-unused-disable-directives",
     "lint:format": "oxfmt . --check",
     "lint:knip": "knip",
     "lint:jscpd": "jscpd --config jscpd.config.json",
-    "lint:full": "yarn lint && yarn lint:format && yarn lint:knip && yarn lint:jscpd",
+    "lint:source": "node scripts/check-source.ts",
+    "lint:full": "yarn lint && yarn lint:format && yarn lint:knip && yarn lint:jscpd && yarn lint:source",
     "format": "oxfmt . --write"
   },
   "dependencies": {
-    "next": "16.0.0",
-    "react": "19.2.0",
-    "react-dom": "19.2.0"
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "clsx": "^2.1.1",
-    "jscpd": "^4.0.5",
-    "knip": "^5.66.3",
-    "oxfmt": "^0.55.0",
-    "oxlint": "^1.70.0",
-    "oxlint-tsgolint": "^0.23.0",
-    "tailwind-merge": "^3.4.0",
-    "tailwindcss": "^4",
-    "typescript": "^5"
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "clsx": "2.1.1",
+    "jscpd": "4.0.5",
+    "knip": "6.49.0",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "tailwind-merge": "3.7.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2"
   }
 }

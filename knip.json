@@ -1,6 +1,6 @@
 {
-  "$schema": "https://unpkg.com/knip@latest/schema.json",
-  "entry": ["src/app/**/*.{ts,tsx}", "src/lib/utils.ts"],
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": ["src/app/**/*.{ts,tsx}", "src/lib/utils.ts", "scripts/*.ts"],
   "ignore": [
     "next-env.d.ts",
     "next.config.ts",
@@ -8,6 +8,6 @@
     "jscpd.config.json",
     "tailwind.config.*"
   ],
-  "project": ["src/**/*.{ts,tsx}"],
+  "project": ["src/**/*.{ts,tsx}", "scripts/**/*.ts"],
   "ignoreDependencies": ["tailwindcss"]
 }
